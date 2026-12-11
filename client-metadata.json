@@ -1,0 +1,15 @@
+{
+  "client_id": "https://jimmy07788.github.io/ae-eu-shop-mcp-metadata/client-metadata.json",
+  "client_name": "AE EU Dashboard",
+  "redirect_uris": [
+    "http://127.0.0.1:8766/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
